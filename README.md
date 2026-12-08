@@ -16,6 +16,11 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 ---
 
+> **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
+> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC/Schematic/KinetiCoreDC-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC/BOM/KinetiCoreDC-ibom.html) · [Datasheets locales](Document/Datasheet/README.md)
+
+---
+
 ## 1. Vue d'ensemble & Applications
 
 Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\text{ MHz}$, horloge interne HSI) et d'un pont en H intégré **DRV8874PWPR**, la carte intègre l'ensemble de l'électronique de puissance, de protection et de conditionnement nécessaire au pilotage précis d'un actionneur DC en environnement embarqué :
