@@ -3,7 +3,9 @@
 ![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
 ![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
 ![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
-![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
+[![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)](LICENSE)
+[![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml)
+[![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC/)
 
 🌐 **Langue / Language :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
 
@@ -17,7 +19,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 ---
 
 > **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
-> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC/Schematic/KinetiCoreDC-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC/BOM/KinetiCoreDC-ibom.html) · [Datasheets locales](Document/Datasheet/README.md)
+> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC/Schematic/KinetiCoreDC-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC/BOM/KinetiCoreDC-ibom.html) · [Datasheets locales](Datasheet/)
 
 ---
 
@@ -33,14 +35,14 @@ Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\
 
 ## 2. Caractéristiques électriques
 
-L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité, tandis qu'une diode TVS **SMBJ15CA** protège le régulateur $+3{,}3\text{ V}$ contre les transitoires.
+L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité, tandis qu'une diode TVS **SMAJ15CA** protège le régulateur $+3{,}3\text{ V}$ contre les transitoires.
 
 | Paramètre | Symbole | Min | Typ | Max | Unité | Conditions / Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Tension d'entrée** | $V_{\text{IN}}$ | $5{,}90$ | $7{,}4\text{–}11{,}1$ | **$14{,}75$** | $\text{V}$ | Compatible LiPo 2S ($8{,}4\text{ V}$) et 3S ($12{,}6\text{ V}$) |
 | **Tenue inversion polarité** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocage par N-MOSFETs tête-bêche |
 | **Seuil sous-tension (coupure)** | $V_{\text{UVLO}}$ | — | $5{,}90$ | — | $\text{V}$ | Enclenchement à $6{,}20\text{ V}$ (config. défaut) |
-| **Seuil surtension (coupure)** | $V_{\text{OVLO}}$ | — | **$14{,}75$** | — | $\text{V}$ | Réarmement à $14{,}01\text{ V}$ (TVS `SMBJ15CA`) |
+| **Seuil surtension (coupure)** | $V_{\text{OVLO}}$ | — | **$14{,}75$** | — | $\text{V}$ | Réarmement à $14{,}01\text{ V}$ (TVS `SMAJ15CA`) |
 | **Courant moteur régulé** | $I_{\text{TRIP}}$ | — | **$2{,}6$** | **$2{,}6$** | $\text{A}$ | $V_{\text{REF}} = 2{,}50\text{ V}$, $R_{\text{IPROPI}} = 2{,}49\text{ k}\Omega$ |
 | **Courant moteur crête** | $I_{\text{PEAK}}$ | — | — | **$6{,}0$** | $\text{A}$ | Limite silicium `DRV8874` (`XT30` : $15\text{ A}$ cont.) |
 | **Puissance d'entrée** | $P_{\text{IN}}$ | — | $32{,}8$ | $38{,}4$ | $\text{W}$ | À $I_{\text{TRIP}} = 2{,}6\text{ A}$ (jusqu'à $88{,}5\text{ W}$ crête à $6\text{ A}$) |
@@ -58,7 +60,7 @@ Toutes les entrées/sorties externes sont équipées de protections contre les d
 
 | Connecteur | Interface | Signal / Protocole | Conditionnement & Protection | Compatibilité |
 | :--- | :--- | :--- | :--- | :--- |
-| **`J2` / `J3`** | `XT30PW-M` (2 pts) | Puissance $V_{\text{IN}}$ / Moteur | TVS `SMBJ15CA`, N-MOSFETs, LEDs sens/PWM | LiPo 2S–3S, moteur DC à balais |
+| **`J2` / `J3`** | `XT30PW-M` (2 pts) | Puissance $V_{\text{IN}}$ / Moteur | TVS `SMAJ15CA`, N-MOSFETs, LEDs sens/PWM | LiPo 2S–3S, moteur DC à balais |
 | **`J11`** | `JST-GH` (3 pts) | RS-485 Half-Duplex ($\le 500\text{ kbps}$) | `THVD1400D`, terminaison $120\ \Omega$, TVS `SM712` | Bus multi-axes, télémétrie |
 | **`J7` / `J8`** | `JST-GH` (2 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleurs `TLP2310`, clamp inverse `SMF6.0A` | Consigne PWM/RC, voie redondante |
 | **`J12`** | `JST-GH` (6 pts) | Bus hybride `SPI2` ou `I2C1` | TVS `ESD224DQA` ($0{,}5\text{ pF}$), $+3{,}3\text{ V}$ ($22\ \Omega$), pull-ups `DNP` | **AS5047P**, **AS5048A**, **MA730**, **AS5600** |

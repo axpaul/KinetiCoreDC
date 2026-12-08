@@ -97,7 +97,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 17.78 20.32 180.0) (length 5.08)
+      (pin passive line (at 17.78 20.32 180.0) (length 5.08)
         (name "CPH"
           (effects (font (size 1.016 1.016)))
         )
@@ -105,7 +105,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 17.78 17.78 180.0) (length 5.08)
+      (pin passive line (at 17.78 17.78 180.0) (length 5.08)
         (name "CPL"
           (effects (font (size 1.016 1.016)))
         )
@@ -113,7 +113,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 17.78 15.24 180.0) (length 5.08)
+      (pin passive line (at 17.78 15.24 180.0) (length 5.08)
         (name "VCP"
           (effects (font (size 1.016 1.016)))
         )
