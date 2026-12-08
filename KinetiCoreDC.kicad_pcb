@@ -222,7 +222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -233,11 +233,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "158b89a3-f383-427b-9906-1ca8fa9049bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "796edee8-3554-44d2-b3e4-117b924b8a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4d51556-7825-4458-89c1-c1189aba687b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "976ab63f-25ae-485a-b916-17b4dca92358")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -414,7 +447,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Datasheet/DRV8874.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -425,7 +458,7 @@
 				)
 			)
 		)
-		(property "Description" "40-V, 6-A H-bridge motor driver with integrated current sensing feedback"
+		(property "Description" "Brushed DC H-Bridge Motor Driver 40V 6A Peak HTSSOP-16-EP"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -436,107 +469,36 @@
 				)
 			)
 		)
-		(property "MF" "Texas Instruments"
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "758a0f2d-a6df-4594-82b2-c40d4cee4a2f")
+			(uuid "84b37e5a-ba43-4f71-bdbb-d36ae6209c70")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Package" "HTSSOP-16 Texas Instruments"
+		(property "MPN" "DRV8874PWPR"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ef14a02-0552-4245-8556-068ce4bc1afc")
+			(uuid "62fdc447-4bd3-4059-88bf-7eb04ef5ee93")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Price" "None"
+		(property "LCSC" "C1855818"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "655a51df-3a61-4d8b-b1b6-98195034d9cb")
+			(uuid "23c0b65a-8ce1-4fa0-bbc7-6bfa94c0269e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DRV8874PWPR/Texas+Instruments/view-part/?ref=snap"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "183d32d8-3b88-472b-90e1-72fec4b448b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MP" "DRV8874PWPR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "66466c29-a87c-4046-a30f-9931808fa5ef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=4000699&manufacturer=Texas Instruments&part_name=DRV8874PWPR&search_term=drv8874"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17ad2080-0f3e-4673-bf67-d063700f5c1c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d72a1ac5-547a-4c92-adf1-7bdf2dabdb59")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/DRV8874PWPR/Texas+Instruments/view-part/?ref=eda"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "063201a9-c636-43b5-a74d-8183c6796167")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -977,7 +939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -988,11 +950,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 120R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "feb79a5a-1b5c-430c-b947-214ee196b237")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11518e14-cb66-40da-a016-7698cc92df5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1200T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e79e4264-df02-4481-8358-25ad18b91555")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6ddb292-3691-4de8-a6d4-f0cdf52ee89a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1159,7 +1154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1170,11 +1165,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector JST-GH 1.25mm 3-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a3413658-204e-41dd-b799-d11d78d751c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64e60938-be4f-4566-8580-c2ff8fc4a8d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM03B-GHS-TB(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdf36754-84c3-499b-add6-7d7b7bc61ec1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C514175"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e728e36-40a2-4f0e-8cb0-0586b4e0529b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1592,7 +1620,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "LED_Red"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1604,7 +1632,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1615,7 +1643,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, small symbol"
+		(property "Description" "LED Red 620nm 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1636,6 +1664,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b81ec7d-fdbd-4d79-a093-05d1c03d6db4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603R"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f006638-8c1d-4f4a-829e-089e9a559595")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8245b937-4762-40a3-aa7f-2c345b770b12")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1874,7 +1935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1885,11 +1946,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 180R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "125286a3-b19d-4926-9017-c98632310032")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b47321f6-ee43-4eb9-a969-8d12567dec50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1800T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43554aeb-68c9-48d5-91a2-527053649843")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22828"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3d7fbb8-c213-42d4-a3ed-9ae3d782e6e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2091,7 +2185,7 @@
 				)
 			)
 		)
-		(property "Value" "4K7"
+		(property "Value" "4.7k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2103,7 +2197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2114,11 +2208,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 4.7k 1% 1/10W 0603 (DNP - I2C only)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9b289e8a-f38f-4cf8-90f8-04b986e65f60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "787335bc-80b4-4f65-a741-2336de00a802")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5830185-46f6-4232-abe3-4843dfc7d671")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e36161d-f848-464f-a566-0f1121739a1f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2135,7 +2262,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -2304,7 +2431,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2315,11 +2442,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 1uF 50V 10% X7R 0805"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d16ef496-0d61-4b91-9185-7368ac7187cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39aaf6bc-fa3e-415e-a94d-e5d76349635f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20f87d03-b3c7-4374-bc5d-adf4781707e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9b27267-2655-41ca-be12-d77f64db0368")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2483,7 +2643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2494,11 +2654,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 330R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47c86bae-7be5-4143-9c3d-eb59667f9255")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82ee50ad-4473-470e-b3fa-4b7f97e82902")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3300T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cae278b2-6737-4e68-bf53-a2b9cf58108b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b86bddc7-eb0b-49c7-bdfa-b740355ca0b5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2690,7 +2883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2701,11 +2894,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7cbe43d9-1573-4b9c-bd81-468028394155")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc828c25-bd35-426d-ab39-b4409a5e3416")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36ee6ca5-bb11-4c42-8f65-1ed85cfc2f2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0c33975-d577-4518-b3e3-0574b32d9051")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2873,7 +3099,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2885,7 +3111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2896,11 +3122,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 1k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a8f7ce36-1121-45ac-9d2f-d118a041c707")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "200d2c3e-47f9-4da0-a4a6-7d213501ec8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2676d692-a352-44ac-b2b4-8dca6346b48a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "216d4c93-81db-4e41-872b-9b7fb6d328ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3095,7 +3354,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3106,11 +3365,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 68k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea54d84d-f072-4b17-9f83-d788965935c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "745fe872-cf0c-4bb7-9d61-ed3f02c7adc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF6802T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43e76864-1f88-43cf-83c0-173a9f525f4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23231"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2527cf14-e261-409b-b4c9-6fde16f8a30c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3311,7 +3603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3322,11 +3614,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "798c487f-893e-4750-bd71-8c0a59c3b545")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac85186e-9623-4f3f-b50b-3e18ddf13296")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4317d27-fd77-444e-ab4e-97c042e13e61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb91354e-0a43-453d-a184-bbe8be3b0bd9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3504,11 +3829,44 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" "N-Channel MOSFET 50V 220mA SOT-23"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4ea7d746-8664-4da7-bf8d-2b1d141ceb7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02bb9323-4747-44c2-9432-19b2df5a6de7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BSS138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "342e80c5-b652-4899-918b-4db567ff6d16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52895"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43488102-55bc-4616-833c-170b1aa53be6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3897,7 +4255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/TLP2310_datasheet_en_20220913.pdf?did=29657&prodName=TLP2310"
+		(property "Datasheet" "Datasheet/TLP2310.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3908,11 +4266,44 @@
 				)
 			)
 		)
-		(property "Description" "5-Mbps low-power non inverting photocouple, 3.75 kVrms, 2.7 - 5.5 Vdd, push-pull output"
+		(property "Description" "High-Speed Logic Optocoupler 5Mbps 3.3V-5V SO6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e90d588a-ddc2-448c-ab5c-e6e448ef3f96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Toshiba"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9563cceb-8f1a-42f2-9f95-ba1a568572d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLP2310(TPL,E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "137fa32c-5a8a-4275-9e95-f68c485c6132")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7473281"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5212099-d5e4-4440-ad56-10c8cc1bafb8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4308,7 +4699,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74LVC2G14.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4319,11 +4710,44 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-Trigger Inverter 1.65V-5.5V SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e9f0b38e-417e-4ba8-b478-0c72c1a970fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b50c2cea-598a-4e20-bb60-e386c520ad65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74LVC2G14W6-7"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a53b7ec6-8826-4d7f-9460-bce0d2a1ef3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C384558"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87367e03-4e2e-49f9-be5b-90e3fb3381d7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4714,11 +5138,44 @@
 				)
 			)
 		)
-		(property "Description" "4-Channel Low Capacitance TVS Diode Array, DFN-10 / USON-10"
+		(property "Description" "4-Channel Low-Capacitance ESD Protection Array USON-10"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2866876-6565-4147-b27f-570b5140f921")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4def9fe-15f7-4518-a28f-6cb615f21451")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESD224DQAR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fd7f262-e4f0-4c43-8839-17be2ff48cb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1981316"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c43ab227-9404-43ed-8ec3-5f5143759629")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5165,7 +5622,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5177,7 +5634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5188,11 +5645,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "768e8432-05c1-4421-83f4-f0f97d293b61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81796481-f907-4bea-8666-5620c8a6d768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b13423c-d84a-4675-9d1a-a8c61faf47a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b0162e2-34ae-4112-a5de-48542c2855fa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5384,7 +5874,7 @@
 				)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5396,7 +5886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5407,11 +5897,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 47k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8cf8398d-2537-429e-974b-2518eacf8b99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5ff8c36-0d57-46dc-8d53-349fcec22177")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4702T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b651fbd-23cd-49f3-be15-66df55c9d990")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef1a7224-c66e-4541-a917-91b69282cf1d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5589,7 +6112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5600,11 +6123,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 22R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77b8cfe8-26de-4571-ba43-15f7e6b3175e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "854f668d-7d38-49fa-8c3f-557cdad6d6e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF220JT5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3baabfff-6798-44b4-988a-5b3cb3bca551")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d15e0bcb-a48a-4fd2-9d0d-7c3052bd21e3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5777,11 +6333,44 @@
 				)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-Line ESD Protection Diode Array 5.25V SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "72cef813-ab34-4999-aa14-0ed190375125")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5a37027-168c-4277-bd54-09c550100c5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67800c2d-f3d5-42a2-bf2c-91682334bfee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2f84914-b90f-4cdc-83fd-0dda5e27643b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6155,7 +6744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6166,11 +6755,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1b6dda0f-d2c6-4c47-8a61-77df0177e8d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb5ae348-6002-4dd6-ad00-737cb98d0558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f498282-af7c-44d4-9927-139f164a3c87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2899dfb-f1db-4c65-b64f-fa4ea38225f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6387,7 +7009,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP1703Ax-330xxDB"
+		(property "Value" "MCP1703T-3302E/DB"
 			(at 0 4.5 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6399,7 +7021,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20005122B.pdf"
+		(property "Datasheet" "Datasheet/MCP1703.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6412,7 +7034,7 @@
 				)
 			)
 		)
-		(property "Description" "Low Quiescent Current LDO Regulator, 3.3V, 250mA, Vin<=16V, SOT-223"
+		(property "Description" "LDO Voltage Regulator 3.3V 250mA 16Vmax 2uA Iq SOT-223"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6422,6 +7044,39 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d91bf9bd-c4a0-4dc1-912f-a3602bad04e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP1703T-3302E/DB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5643866-78d2-499a-bcd5-069d02a23b4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C148040"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ead5169a-1473-4193-a7e2-69e1f776bac9")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6714,7 +7369,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/68995/sis412dn.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6725,7 +7380,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET N-CH 30V 12A 1212-8 PPAK | Siliconix / Vishay SIS412DN-T1-GE3"
+		(property "Description" "N-Channel Power MOSFET 30V 12A 10mOhm PowerPAK-1212-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6736,159 +7391,36 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "Vishay"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a31ae7c0-7044-4234-9178-cd8afee62e48")
+			(uuid "4ae9dab7-0fd0-4fc8-a836-db4856c45a12")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MF" "Vishay Siliconix"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "MPN" "SIS412DN-T1-GE3"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c967041-9d80-4ec7-9c1c-871ab2473c9a")
+			(uuid "5e7c31ce-7945-4b1a-b545-e4c5c05dad24")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MOUSER_PRICE-STOCK" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SIS412DN-T1-GE3?qs=cPOO8qjhL6NqDrBget0Fyg%3D%3D"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "LCSC" "C111309"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "afa305a1-b4bb-4b22-adf2-0f393ba7dae9")
+			(uuid "8a987046-f09d-4b32-9994-bb15f391db31")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" "781-SIS412DN-T1-GE3"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3be6d1c4-1a87-4e54-bc7c-d17286845565")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Price" "None"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e885f8bd-6443-429a-b687-6957936eb104")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Package" "PowerPAK®-1212 Vishay"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c082c75a-d5f3-486b-a6e4-835c9a1dcffb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/SIS412DN-T1-GE3/Vishay/view-part/?ref=eda"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2af3165a-88af-4b4f-bde8-091b666038a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "HEIGHT" "mm"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5129fcc3-d4e0-4ec4-9604-ccbd0219d833")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/SIS412DN-T1-GE3/Vishay/view-part/?ref=snap"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "58aa7cc4-72e7-4d07-acec-7612b014f1cb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MP" "SIS412DN-T1-GE3"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "61215af3-5a83-40df-a2d6-55aff22a6d54")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1204a34f-ac89-413c-92dd-924a391f209d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "SIS412DN-T1-GE3"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e53a3caf-7467-4166-b22c-0429e785fde1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7139,7 +7671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7150,11 +7682,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector JST-GH 1.25mm 3-Pin Right-Angle SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c18e3402-935f-4034-bfc5-b367f0dbd954")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c399c6e-6e9e-4a77-8ea2-c2c908cfdb65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM03B-GHS-TB(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e707b93f-bb5b-4de2-84d2-5dd65688d27f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C514175"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "337a7764-1b13-4588-98f5-8bed1e2f1fe3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7593,7 +8158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
+		(property "Datasheet" "https://www.protekdevices.com/xyz/documents/datasheets/psm712.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7604,11 +8169,44 @@
 				)
 			)
 		)
-		(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
+		(property "Description" "Asymmetric RS-485 TVS Diode Array -7V/+12V 600W SOT-23"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2c2e4103-b87c-474f-bb26-6d4e80b664c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ProTek Devices"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d57f303-ece8-4af5-8534-502ebf06c071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PSM712-LF-T7"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e5cd8ee-5450-418c-9e77-9a31bb87da19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C32677"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98f16640-5d93-4bc4-9fcb-4459679a8e22")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8012,7 +8610,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8024,7 +8622,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8035,11 +8633,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "29efe061-81f1-4f0d-857d-8060190a2cea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9baa2423-5c67-414e-a4eb-26278ec12542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e7835dd-2873-4202-b7d1-88f210a21773")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a7d9206-ea8f-4ec0-bdec-453ee0f3348e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8202,7 +8833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8213,11 +8844,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4ab2d213-6ffa-4a08-bd09-6f450194351a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f76fbd79-e2e2-4765-b6b9-d4b8f7398121")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c768cd5-d819-4cdf-9eb9-c9fe1f234a5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44643452-2c05-41d2-9f9b-c4306024e38c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8381,7 +9045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=e99dc7e8-7338-4510-a04c-1b016734d363"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8394,7 +9058,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+		(property "Description" "Unidirectional TVS Diode 6.0V 200W SOD-123FL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8404,6 +9068,39 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd83584a-b50d-421d-81f4-775c80e957ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMF6.0A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a952de1c-bd02-42dd-ae96-059d653c3bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C207260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d342c79-a43f-421f-a977-ded1a8478606")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8726,7 +9423,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8737,11 +9434,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90d96003-18c4-435c-a1dc-7cf43f572d81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40e98b50-1fff-46d6-a1c6-971390fb54e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93d00d56-3a4d-458b-8cf6-09f2ff153ed2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ef61192-f7fc-4731-922b-a97c85ecbff9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8899,7 +9629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/TLP2310_datasheet_en_20220913.pdf?did=29657&prodName=TLP2310"
+		(property "Datasheet" "Datasheet/TLP2310.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8910,11 +9640,44 @@
 				)
 			)
 		)
-		(property "Description" "5-Mbps low-power non inverting photocouple, 3.75 kVrms, 2.7 - 5.5 Vdd, push-pull output"
+		(property "Description" "High-Speed Logic Optocoupler 5Mbps 3.3V-5V SO6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97da7c5c-30f1-47fd-9300-6e9a924440b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Toshiba"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27187505-ac0d-4e83-b14a-cfc1cfb67c57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLP2310(TPL,E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a808e89-30a5-4700-b730-77680871663a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7473281"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "948d59d9-9abe-42cc-8963-9ff90bfa11db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9350,7 +10113,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9361,11 +10124,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 1uF 50V 10% X7R 0805"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9fc1387-25c4-4524-bd24-69bf2ac4136c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb2d5b4d-9f82-42c3-aa91-c145475c15ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15a2be37-c48b-469a-a797-a1689b01ab51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7639f10-63cd-43c0-9d4f-466b39fd2f26")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9538,7 +10334,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9549,11 +10345,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 22nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "efb9225e-caff-4a64-8d07-e8404d7da130")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cccec759-9ea8-4d26-9190-b2caa4f953f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B223KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e59ab231-f7e9-4daf-919b-c9685056f1a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb059d19-4014-4411-9d50-4fdaa9e896d0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9750,7 +10579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9761,11 +10590,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 22R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4a315449-f826-4d9c-bc54-808f53d03565")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be0699a3-319a-40e0-bef4-d64667d30233")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF220JT5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ab267cc-aeed-40c3-908c-018867a6165b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13115dc2-a342-4f46-b5e8-4600a9dbcd7e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9941,7 +10803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9952,11 +10814,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f531b94-ae3e-4bee-8a6e-910e3e7379a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f13c658f-f1a1-4184-b3b5-7a14dcf0224a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb78339d-8c06-4903-acd0-3eecb97a485d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d955ab1-3579-44ed-a4ea-7f03a1d02a6e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10124,7 +11019,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10135,11 +11030,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector GH 1.25mm 2-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "41d8b1a1-9859-4f9c-9cfa-1ad7f3b15143")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XYECONN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3804fd7a-78a5-4b36-938b-4a793670f317")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XY-SM02B-GHS-TB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c37c738c-7dfd-41a2-83e3-f38dc80f55a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54582897"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12e54aea-6708-4f60-b9ab-348a0445fb6e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10558,7 +11486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10569,11 +11497,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "36a4205b-39cf-41aa-8afd-fc67f49db3e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "731d1af2-b0b8-46a6-8c1b-c98583aa31c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "839eed9a-41cd-42b2-ac00-7dc6750f1420")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f21fa7fc-b4da-44b7-8060-40728310f20b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10783,7 +11744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10794,7 +11755,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
+		(property "Description" "Mounting Hole M3 3.2mm with Pad"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10995,7 +11956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/4365fa.pdf"
+		(property "Datasheet" "Datasheet/LTC4365.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11006,11 +11967,44 @@
 				)
 			)
 		)
-		(property "Description" "UV, OV and Reverse Supply Protection Controller, 50/60Hz noise rejection, TSOT23-8"
+		(property "Description" "UV/OV and Reverse Supply Protection Controller TSOT-23-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aa69b7b0-29cc-4ddf-8b7a-866821629bb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "141732fe-0495-4468-9dd7-be3daae38a47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTC4365HTS8#TRPBF"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c235854-1cf7-4a6d-8f43-d5d7c97d3029")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C688321"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d5e47aa-dd2e-4168-8868-53e6f6bed1ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11419,7 +12413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/68995/sis412dn.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11430,7 +12424,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET N-CH 30V 12A 1212-8 PPAK | Siliconix / Vishay SIS412DN-T1-GE3"
+		(property "Description" "N-Channel Power MOSFET 30V 12A 10mOhm PowerPAK-1212-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11441,159 +12435,36 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "Vishay"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7efcab2f-a6bf-4906-b66f-6c9ed9251e6a")
+			(uuid "4c9e1e2d-c51b-4552-9986-4350649fe70c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MF" "Vishay Siliconix"
+		(property "MPN" "SIS412DN-T1-GE3"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "acd36187-d87a-4b2f-8dfe-a3f796c60062")
+			(uuid "cb2efe72-07b8-415c-be8f-6cc31fe1134e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MOUSER_PRICE-STOCK" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SIS412DN-T1-GE3?qs=cPOO8qjhL6NqDrBget0Fyg%3D%3D"
+		(property "LCSC" "C111309"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cdd69173-18f7-4393-b8cd-7f04d2d52247")
+			(uuid "ea44fc79-1837-45b6-9f08-3cee5e22ccab")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" "781-SIS412DN-T1-GE3"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a9149411-5a53-4f9a-b94b-508e2749a460")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Price" "None"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b0a867db-54e3-4135-a330-f758ae2cf91d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Package" "PowerPAK®-1212 Vishay"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1f5eaed1-eb00-4ba3-a679-0c09bc5f19a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/SIS412DN-T1-GE3/Vishay/view-part/?ref=eda"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cb6b1d40-e9c0-4bc3-8e13-10fa97881cf7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "HEIGHT" "mm"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "de72adbe-d5c9-4b31-b7d3-86c2ca36ce77")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/SIS412DN-T1-GE3/Vishay/view-part/?ref=snap"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6f22524c-39dd-414a-b496-c0c6bbf95723")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MP" "SIS412DN-T1-GE3"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7842e6ad-7ffd-4118-9b37-654ebd9b7458")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fc2b1b30-722c-4e86-b098-28297c366e83")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "SIS412DN-T1-GE3"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15c216cb-83b9-436c-a7fb-20957c6a8393")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11824,7 +12695,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "LED_Green"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11836,7 +12707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11847,7 +12718,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, small symbol"
+		(property "Description" "LED Green 525nm 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11868,6 +12739,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17086122-7d47-4329-ae76-1366ad9143f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12db5293-8111-4894-8493-21e721b41de5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e77eebd-ad6b-4979-b6f4-9e51890d4445")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -12093,7 +12997,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12104,11 +13008,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "359907e4-cc8a-45b6-b576-98a6dc94be97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30625816-8565-48c8-bbf7-1e6bbca861d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee0dbc7d-6c39-4bf5-b91f-4722a56fa0da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91e059d1-a2e4-4d70-a90e-4986393c629f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12304,7 +13241,7 @@
 				)
 			)
 		)
-		(property "Value" "4K7"
+		(property "Value" "4.7k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12316,7 +13253,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12327,11 +13264,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 4.7k 1% 1/10W 0603 (DNP - I2C only)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "38c715dd-c81e-40f7-8062-000dc6cc1f68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16764002-32fa-4232-94dc-727e517b3585")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a174a54e-072c-4573-afc0-c9cd972c323c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "228eb2ef-9949-4a3f-8041-9b4d13ed725b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12348,7 +13318,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -12500,7 +13470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12511,11 +13481,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 330R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f5e8b89d-976e-47df-b6ba-b31bbf2a251b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5c0cab6-2214-44d4-aaa2-5330e6768045")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3300T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f73a9d3-9c38-4da5-a88f-459e1336c74f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2e14f03-2c13-4b2c-8bb1-06bb9add107c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12698,7 +13701,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12709,11 +13712,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 4.7uF 25V 10% X5R 0805"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "65db415c-2e9a-4e87-96fb-e6af729aeb20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3544cad-08d5-486e-a2bf-0149f03e33fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A475KAQNNNE"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b2ee41d-a3d8-471e-917e-d14018c53b87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0476c3f8-e840-497a-b690-0b3631fd9390")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12885,7 +13921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12896,11 +13932,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 330R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd79365c-785c-4348-8448-9ece43e86510")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "484a7274-1eef-4088-9c77-208409d9d642")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3300T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2796b5d5-4706-4e56-9e29-a554df95d76c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "360d0887-bda3-45a0-9e6a-3fa321090555")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13083,7 +14152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13094,11 +14163,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8247abf4-679e-4fea-84db-0e937e7e5236")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2540ad83-6f47-4622-87af-0c8cbbdd416f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b141b78-bfa8-4d4f-a5da-9615e8c57d70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ed65c78-4bd6-4091-a4b6-b8957a595447")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13283,7 +14385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13294,11 +14396,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "15540092-e581-45cf-afb8-1e8c3ef8aa73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f71dc6cc-10b7-4c7d-9d03-7d9ff90e6009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF100JT5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd4a9257-f532-43ca-b61e-08697008706f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "affc6499-73e3-4c27-b48d-c4d75c18f939")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13471,7 +14606,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13483,7 +14618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13494,11 +14629,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19f2063f-62ca-4b77-8f93-3fe339f91af7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03b13974-8f34-45fa-88e6-889da01f8c29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20c664e9-4a51-44f8-af45-7891984d9299")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7460df1d-8173-453d-ab60-d11784ef3c96")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13708,7 +14876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13719,11 +14887,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 150k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "341d5881-422b-4a07-9f56-f2155027a366")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "536a909f-189a-4d35-b9e4-79f654a1574c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1503T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34c9ff1e-ae31-467e-825e-0e3516bbce79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22807"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55c2624f-f824-4ace-9572-307fea025572")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13884,7 +15085,7 @@
 				)
 			)
 		)
-		(property "Value" "SMLVN6RGB"
+		(property "Value" "SMLVN6RGB1W1"
 			(at 5.76 6.595 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13896,7 +15097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rohm.com/datasheet/SMLVN6RGB1U"
+		(property "Datasheet" "Datasheet/SMLVN6RGB.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13907,11 +15108,44 @@
 				)
 			)
 		)
-		(property "Description" "High Brightness Tri-Color LED, RGB, 3.5x2.8mm"
+		(property "Description" "RGB Tri-Color LED Common Anode 3.5x2.8mm SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "621ae2c3-6286-48c7-9d35-7c33c3aa2799")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ROHM Semiconductor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e1b4412-a36d-494b-afcf-9504f825619c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMLVN6RGB1W1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4c372b9-9987-4bcc-ac3f-1581796327b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2842809"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6140888-9035-479f-b171-06ee0e5a4f9d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14197,7 +15431,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14208,11 +15442,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0805"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7651a12-8a12-4dd6-a9be-e4c3ae8626f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcb22c09-60c9-47c5-a7a1-74318972f890")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "433d0e47-261a-4ac9-9837-bf44fe0b2c50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0a183b1-9937-4746-9584-dd8063adda02")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14390,7 +15657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14401,11 +15668,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1dfe0ece-fff3-4542-9820-67177b84003a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd966221-c5a2-4099-9a51-08307a65eee5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5a97d37-11f4-42ee-87ba-ec002b179a51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46c414ad-0b3d-4b22-b173-4630845c5103")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14570,7 +15870,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14582,7 +15882,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14593,11 +15893,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 1k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "95e1101f-9c6d-4ca9-a6b3-059c0e627731")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3493de27-9961-485e-b304-ded0299a04b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3a2334f-c560-4074-898e-b7548394270f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93f853d0-d49b-4461-805b-00e02655d57c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14801,7 +16134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14812,11 +16145,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.7M 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "662a9ae7-036f-4d66-8e64-651a16d234b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96c3ba3b-9575-4e22-9962-41eb651b14ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2704T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed867491-8521-457e-b684-0c04a215ad81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26095"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e71436d2-a13b-4c0e-a4cc-0401e6ed29f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14988,7 +16354,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14999,7 +16365,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
+		(property "Description" "Mounting Hole M3 3.2mm with Pad"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15244,7 +16610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15255,11 +16621,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 0R Jumper 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cdfb3f2b-b324-44d6-815a-2cdf87506f87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56127fc0-f793-49f5-ba81-0674c6a059d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1d41700-f876-4805-9049-b80f1de7b51e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "269f4439-27e7-4ed9-9d9e-e8ff801037e3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15448,7 +16847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15459,11 +16858,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 470R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "070e3717-acbe-4929-af30-8952ba309098")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c47699d2-af19-4088-9559-8f010f5988a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfb7de92-b376-4d7b-a166-ef3c0e05ef66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b998aa0e-80a4-4631-8cc5-fe8bdb0f56b3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15649,7 +17081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15660,11 +17092,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f87a236-ce71-4add-929c-699294674e1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f93742bc-0858-4205-bb0e-4da8f1bbc95d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d08001e5-c01a-4184-9435-5e4f63b282e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "916a9c51-3a38-4f83-a480-907ea162f0ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15825,7 +17290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15836,7 +17301,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
+		(property "Description" "Mounting Hole M3 3.2mm with Pad"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16015,7 +17480,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ15CA"
+		(property "Value" "SMAJ15CA"
 			(at 0 2.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16040,7 +17505,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+		(property "Description" "Bidirectional TVS Diode 15V 400W DO-214AC (SMA)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16053,16 +17518,36 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Littelfuse"
+		(property "Manufacturer" "Littelfuse"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f1d7110-2f4b-425b-8959-369cbb69893b")
+			(uuid "4bf1face-7883-4b31-82ac-f5d41b886479")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15CA"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05ff51ad-1d1c-425a-8e05-f43c3701568f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C223985"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25571fe1-81ec-46a4-91b3-68f1d7a8c282")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -16366,7 +17851,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16377,11 +17862,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector JST-GH 1.25mm 4-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fffcfe31-1a19-43d0-bf0a-785000b5b0df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd77ab1f-cbd6-41f9-a66a-a1024098796a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7773194f-6fde-4059-a1f1-ba9ee7018b07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C189895"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41de3d27-8c41-442d-82a5-dc9fb7c2b620")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16828,7 +18346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74LVC2G14.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16839,11 +18357,44 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-Trigger Inverter 1.65V-5.5V SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7b8c3ad3-1f26-47dc-b4f1-24a2fc1678b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9957d381-dfac-41eb-9d6f-26f0263bbbb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74LVC2G14W6-7"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac05ca2e-10b6-400d-957e-56cd2dd093bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C384558"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64b506bc-e2e2-4997-a059-d98f0d8111d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17238,7 +18789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17249,11 +18800,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 180R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9a7eab7d-2111-4cc3-a135-b86f79b23b3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cf67599-414d-45ad-9bc8-74df2a5764d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1800T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2e906b3-aa70-473c-9377-fcc654a44544")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22828"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ab7818a-99b7-4af9-b221-d77e74f4dff4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17435,7 +19019,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17446,11 +19030,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0376225a-1b39-48ab-9cd0-1d534a57bf30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57273b12-f5af-43ef-aa7d-89af41b24347")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF100JT5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "728a1751-290e-46f7-b366-a2cb5889b98f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "493cc020-23f4-43b9-8d96-2d47e968c610")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17613,7 +19230,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17624,11 +19241,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e7a57b0-e1f3-4aef-99c1-9595b5cfa494")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "894449ff-79c5-4773-9800-0123ee4c8394")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2c404a6-7f25-4a68-8cb0-d499f469dd54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4522f19-5284-4d64-8cef-f322950a4021")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17836,7 +19486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g070cb.pdf"
+		(property "Datasheet" "Datasheet/STM32G070KBT6.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17847,11 +19497,44 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 128KB flash, 36KB RAM, 64 MHz, 2.0-3.6V, 43 GPIO, LQFP48"
+		(property "Description" "ARM Cortex-M0+ MCU 64MHz 128KB Flash 36KB RAM LQFP-48"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "629c1eef-65af-4201-b4bd-214e66b79b87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ac7ea86-8bcb-40cc-b8b7-1a385141a9a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "STM32G070CBT6"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b3baffc-4a61-43a9-a320-356544a07f76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C529338"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "945db20e-81f9-4f52-8175-4b2c55b1fb53")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18761,7 +20444,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18773,7 +20456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18784,11 +20467,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30181cee-c686-4b20-9423-0737c36011ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c7374ee-d804-4e5e-9f2e-90b092f1ef3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdb92aeb-2805-4a27-8250-151738f9813d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6d38455-4a88-47ae-8f84-e7ede7c73a5f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18990,7 +20706,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19001,11 +20717,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 10nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5197d67d-2179-4750-a1f4-313451e9dc0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b85c3ee-6eb9-4cbc-a59c-23210850f86f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B103K500NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad442d68-3e49-48cd-b86b-8a01a8fcf177")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C57112"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e213456-3637-4935-b92e-d75bb89becba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19169,7 +20918,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19181,7 +20930,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19192,11 +20941,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51b51d0c-644b-44cc-973b-47b3ddd28992")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3d097e6-960c-49e6-b803-f1a82e5b1cd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f2f0d4f-f711-4ed6-93a1-f94ff6dc05c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e313cb70-4af4-4b21-91a9-fcd6f075d448")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19377,7 +21159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19388,11 +21170,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 4.7uF 16V 10% X5R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ee76e50f-20b3-428c-b93d-1050576c8012")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32513a65-71f1-4742-8686-4bf803598fcd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9661dfe4-b47f-4f4f-91da-f8716c81563f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdea3f5f-38ca-4807-944f-57e7774af6c0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19547,7 +21362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19558,11 +21373,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector GH 1.25mm 2-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c972e9c2-b7e3-453b-9ed2-31d31a6581a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XYECONN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27a12943-0558-4d5f-8162-c19584a73a4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XY-SM02B-GHS-TB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11e7e095-6775-459a-895c-c7f70aa60cb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54582897"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "551cc329-24f6-42d5-86d4-296631293184")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19968,7 +21816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2070-IDC-NL_Datasheet_12.pdf"
+		(property "Datasheet" "Datasheet/TC2070-IDC_Datasheet_11.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19981,7 +21829,7 @@
 				)
 			)
 		)
-		(property "Description" "Tag-Connect’s 14-pins connector"
+		(property "Description" "Tag-Connect 14-Pin No-Legs PCB Footprint (SWD + STDC14)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19991,6 +21839,28 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Tag-Connect"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0af5ad6-1c7d-4eb7-af31-24f83a3436f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TC2070-IDC-NL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74a37799-0d34-4f46-bde4-11e34ee11235")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -20342,7 +22212,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20353,11 +22223,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector GH 1.25mm 2-Pin Right-Angle SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c5216d79-f574-45e9-ae4e-65206c293a00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XYECONN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54abe58b-499d-431c-8b10-ce91d8b696a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XY-SM02B-GHS-TB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dde57c6-08dd-4dc8-ad31-bb8a4eca90bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54582897"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a5a7240-18e8-404b-8490-62166c7dfac4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20824,7 +22727,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20835,11 +22738,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 510k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b749e81b-d8bf-41f9-b4f2-73a1f62c14dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "607a5df3-7603-4bf6-a96c-dc30675e2b3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5103T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41a73694-090b-46dd-9cd8-c67a6ddfcf51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23192"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3435fa6-5b8f-45ec-aec6-4773b2e47420")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21033,7 +22969,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21044,11 +22980,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 330R 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c95bb6af-be10-4966-9df0-63563fed2ad0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "433136fb-53b7-4a0b-b0eb-cd171e2a95d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3300T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37dfdd6a-4da3-4ecc-946d-edd9cb200943")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6835dd24-4166-4ccf-98b6-69d904fd31cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21202,7 +23171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21213,7 +23182,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
+		(property "Description" "Mounting Hole M3 3.2mm with Pad"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21434,7 +23403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21445,11 +23414,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "37a838da-2f91-4c48-a652-1473b0c4cbc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd134850-bad7-4ecb-a558-ebc76926c01c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef297eb1-c777-498a-a681-ba9fb0380d58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21ffae4a-e437-4ac4-a50e-cdd8b5bbc7ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21615,7 +23617,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21627,7 +23629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21638,11 +23640,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cce2d52a-5b78-40d6-8952-c76af3df8d14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e54e439f-fd65-4ce8-ae8a-8ddda28c5689")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71c478c7-5ad4-4b5b-b6e2-1092efc917f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a72cf46-cdf0-400a-b75c-d45ac2027aea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21832,7 +23867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21843,11 +23878,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 10nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c6adcc02-3570-4f79-9f1e-19b1849c5d51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ebab7f3-1996-445e-bf24-eb34af2c90a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B103K500NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f19a7e1c-8b92-49e1-bc5f-55b4060875dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C57112"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbd5728d-93ac-45fb-b649-9958687562fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22022,7 +24090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1420.pdf"
+		(property "Datasheet" "Datasheet/THVD1400.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22033,11 +24101,44 @@
 				)
 			)
 		)
-		(property "Description" "Half duplex RS-485/RS-422, 500 Kbps, 3V - 5.5V supply, ±12kV electro-static discharge (ESD) protection, with receiver/driver enable, 32 receiver drive capacity, SOIC-8"
+		(property "Description" "RS-485 Half-Duplex Transceiver 3.3V-5V 500kbps SOIC-8"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "741e4a56-0b03-4138-bcb6-7d1338562e2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b7c175f-46c8-4666-b0ff-19070af45558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "THVD1400DR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b6a16b0-67c7-4d40-9cdf-6d8faf1bf39e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3235232"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30d1d41f-3403-4e88-aef5-7d53be92b748")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22418,7 +24519,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=e99dc7e8-7338-4510-a04c-1b016734d363"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22431,7 +24532,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+		(property "Description" "Unidirectional TVS Diode 6.0V 200W SOD-123FL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22441,6 +24542,39 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1dfd2e99-f895-4c81-92d8-7a9043f4cf97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMF6.0A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd5ac083-3ee2-4a0e-9a44-45285535f7a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C207260"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28116f09-984d-4bd3-a401-3fc3389a1c39")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -22762,7 +24896,7 @@
 				)
 			)
 		)
-		(property "Value" "15K"
+		(property "Value" "15k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22774,7 +24908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22785,11 +24919,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 15k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8649dd3d-d242-4e59-83e4-78600c1e2c80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82ccfc30-6f8d-4bcf-acae-f311faaf21db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1502T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94bc9241-028e-43e5-9e20-b72942cb8fcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22809"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d580b870-8ed4-4534-ad63-3b218a979ae2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22953,7 +25120,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22965,7 +25132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22976,11 +25143,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "31aabbd0-763d-4472-9646-fde6c638a584")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62334b22-d7a1-4e84-8136-d2e983c41300")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "104857d0-50b2-4115-a232-a3f4649211d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41796e21-6650-437e-b79d-3fa6caeb5bf6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23171,7 +25371,7 @@
 				)
 			)
 		)
-		(property "Value" "2.49K"
+		(property "Value" "2.49k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23183,7 +25383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23194,11 +25394,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.49k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad6a5528-0284-44b8-a05c-d195f9a28ecd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7013c03-a7e6-4160-8227-541d233e1e4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2491T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4686321-0601-4176-aca9-9a79749a0597")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22908"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae5cbebe-4ec5-4d97-91ff-172e5b462cc0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23383,7 +25616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23394,11 +25627,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 22R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c498ead-a5ac-43e9-b307-3544db435d21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b7872a4-ea4b-4ade-bdc7-626340396074")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF220JT5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47c31946-d264-49f9-83ad-b916d7cd4c24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42fe49b5-f8fa-48dd-b5b8-e7fbef95959c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23579,7 +25845,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23590,11 +25856,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 330R 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a54d74db-f7a2-48b6-a062-1c6df730f329")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b0be49d-a761-4fca-8c19-2190c3eda69d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3300T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7030921d-9f82-4043-bbf6-91aabee7d69b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f634d911-90e4-4d48-b5f8-182261e34c18")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23756,7 +26055,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x06"
+		(property "Value" "SM06B-GHS-TB"
 			(at 0 3.9 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23768,7 +26067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23779,11 +26078,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector JST-GH 1.25mm 6-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2cd1f2fd-a496-48ab-b2ef-cc913b94e0d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54423553-c656-4ab3-85f3-f48d81e80607")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM06B-GHS-TB(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a818918d-4610-4f0b-b491-ad7171a84441")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C133065"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7978f1c2-18db-43cb-b4a0-677834859f97")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24258,11 +26590,44 @@
 				)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-Line ESD Protection Diode Array 5.25V SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97b146fa-d9d3-448e-ad57-7d3c3ae47c27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9862e9a1-e1ae-4182-919a-813b9bb25196")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0bd7721-956c-41e8-af38-00ca02b529c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ffde368-4877-4f33-b313-813f7398d6bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24640,7 +27005,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24652,7 +27017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24663,11 +27028,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63007296-9af0-46b3-bfa8-a8ddead78be0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cca5fa39-62f6-4f6d-beb1-e938263748aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b80c750-3091-466b-9ea7-062da8bd02d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a44c588-f394-4c81-a70b-1070f6ab092a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24829,7 +27227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24840,11 +27238,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector GH 1.25mm 2-Pin Right-Angle SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9a1e7bf-c1c1-4882-a560-0af89b78d373")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XYECONN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc9bb72f-3684-4343-8d66-26fcdd75eb41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XY-SM02B-GHS-TB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce373576-4b24-4c83-be10-652d3fd0132d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54582897"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16a0df50-c08d-4805-a8d7-715d12bc05f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25292,7 +27723,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25303,11 +27734,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "300b4e24-a3eb-4d0b-903f-26a560137b7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0469f0a-0b5e-4e64-a5c4-2fb2c06d71ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aae6666-26ea-4d19-a9ac-0f23ad7565bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ed2adea-6ff8-4ad6-93e6-f6d3c6f6a178")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25478,7 +27942,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25489,11 +27953,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a4de6d28-1edb-45ac-889c-4e93647656da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "720ac3df-20eb-4820-b4ba-ca32b84630f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ee4f849-dfc0-4313-a854-870d408f41b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b103566-733b-412d-82c3-2684b4471079")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25695,7 +28192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25706,11 +28203,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 18k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ace233eb-5bd3-409b-983c-c9aa42dfa75c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcb80370-6635-4c73-b6fe-87f071b4c0b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1802T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8143f064-087b-4a29-a087-3514e27bef97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25810"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f5b8064-0fb7-4c7a-8eb7-3c09cb08b1f7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25857,7 +28387,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25869,7 +28399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25880,11 +28410,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 1k 1% 1/10W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "82de2d24-89c0-430c-a755-885da6cd4e4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d46a0a92-68ef-4ae1-a88e-6b36669b486b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a66aeee2-427b-4460-9286-baef51b3e935")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "faafa0ca-e3f3-44da-82b0-0117f6129a1f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26045,7 +28608,7 @@
 				)
 			)
 		)
-		(property "Value" "BM02B-GHS-TBT"
+		(property "Value" "SM02B-GHS-TB"
 			(at 0 3.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26057,7 +28620,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh0125.pdf"
+		(property "Datasheet" "Datasheet/eXH.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26068,11 +28631,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Wire-to-Board Connector GH 1.25mm 2-Pin Right-Angle SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "031adc6a-5b39-43ba-bcbc-5845430910a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XYECONN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9841709-7462-47e5-8da5-d3c7974ccccb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XY-SM02B-GHS-TB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e07fe699-ee90-4ad9-829d-5e90c6dd1642")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54582897"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe4a485c-cc9a-489f-947d-46dc00744644")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26522,7 +29118,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26533,11 +29129,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 100nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c94ecff-c4d5-4d53-9dcd-b4169a354710")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d52580c4-cdaf-4c91-be7d-05f133c04614")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e2c5d8e-68d6-4b70-a084-548273beb1a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51e7c567-dde0-4843-bf00-04f4b2423f79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26698,7 +29327,7 @@
 				)
 			)
 		)
-		(property "Value" "2K"
+		(property "Value" "2k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26710,7 +29339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26721,11 +29350,44 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2k 1% 1/10W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7585b1b6-c207-4baa-9982-318eb5cf6556")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87561c30-0caf-4c75-be2c-b7c795a16f9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2001T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c469bf9e-d61e-43e4-be61-6fe0a9dd51f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22975"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fe4ab41-5cc3-424b-9623-ff22c8c14aa6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26907,7 +29569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26918,11 +29580,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 1nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a72159e1-16a6-45c9-8b5c-0705efa63c8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49b700fc-e2f8-4553-b96d-6f0275f06538")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23d97e59-939b-42fa-aa14-63f4972244a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1588"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fa3c1e6-36d7-464c-bea0-a8764cc1cba2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27098,7 +29793,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27109,11 +29804,44 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Ceramic Capacitor 1nF 50V 10% X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6b52caf-9678-48ad-8f04-c265250ce1a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d702181-8bf1-49a4-b76d-57e92499fe68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4261c2c3-ae01-45a7-98b0-d2225d7620fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1588"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20c0366e-24a9-452b-b9f3-71ffef43abb2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27295,7 +30023,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdata/8796827058206/SPEC-PKMCS0909E4000-R1.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27309,7 +30037,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Buzzer, polarized"
+		(property "Description" "Piezo Sounder Buzzer 4kHz SMD 9x9mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27319,6 +30047,42 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6a52474c-e6fb-405c-887c-d287e6ba94ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "PKMCS0909E4000-R1"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4d8144d-9d7f-420a-b255-ad964f91b322")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C910763"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a461e5d9-51eb-4d0f-92ba-0b8e68e4bed7")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
@@ -27674,7 +30438,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "kicad-embed://XT30PW-M.pdf"
+		(property "Datasheet" "Datasheet/XT30PW-M.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -27686,7 +30450,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Socket; DC supply; XT30; male; PIN: 2; on PCBs; THT; Colour: yellow"
+		(property "Description" "Power Connector XT30 Male Right-Angle 15A THT Yellow"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -27698,170 +30462,38 @@
 				(justify mirror)
 			)
 		)
-		(property "MF" "AMASS"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "Manufacturer" "AMASS"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "816b118d-873c-4d5f-b07d-0b39ad208917")
+			(uuid "e3831136-5ecd-4476-a6b2-fd68d50d5f60")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "5 mm"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "MPN" "XT30PW-M30.G.Y"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ec5b5289-7069-4988-95a0-efe0bd549793")
+			(uuid "5515a92c-6948-46cc-bac5-4e24a2ae40a6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Package" "None"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "LCSC" "C431092"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ebeb7c47-3dad-4be6-a71a-e868e93e5292")
+			(uuid "2c2726b4-d088-490d-af04-bc35de0fb711")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" "None"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "96efabd7-17f7-420e-9218-f7d91532af9d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/XT30PW-M/AMASS/view-part/?ref=eda"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "3c1acd5c-75f2-4640-b699-cc1d88950d61")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "866f2376-958d-4901-abbd-d2b9c48c9adc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" "1.2"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "cae030f0-966a-4403-b648-8fdbab648ff8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT30PW-M/AMASS/view-part/?ref=snap"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "27f48ca0-324e-4e53-9d87-38e7e8a76baf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" "XT30PW-M"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "95352416-f950-46ed-804c-5ad199cff7e7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" "Amass"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e825f078-55a7-4036-bf3c-8128e0f78902")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "81e19fbd-bc30-46e7-bcc6-134c695df141")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SNAPEDA_PN" "XT30PW-M"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "24ca284d-34c3-4316-83ab-8379393cd718")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
@@ -28351,7 +30983,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "kicad-embed://XT30PW-M.pdf"
+		(property "Datasheet" "Datasheet/XT30PW-M.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -28363,7 +30995,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Socket; DC supply; XT30; male; PIN: 2; on PCBs; THT; Colour: yellow"
+		(property "Description" "Power Connector XT30 Male Right-Angle 15A THT Yellow"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -28375,170 +31007,38 @@
 				(justify mirror)
 			)
 		)
-		(property "MF" "AMASS"
+		(property "Manufacturer" "AMASS"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "26a32c44-0662-4eca-8971-7076f08711ac")
+			(uuid "80c345ed-ffc0-4067-8e7b-a1c5d0757242")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "5 mm"
+		(property "MPN" "XT30PW-M30.G.Y"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7b9306ba-edd7-4cd9-99ed-775334428ef9")
+			(uuid "be4d4908-acf6-4856-a6fc-50cdcd02b991")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Package" "None"
+		(property "LCSC" "C431092"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a4060c89-9a04-4f18-b72f-086086448b4e")
+			(uuid "ad30b037-360f-4c66-a9eb-3b5240d746dc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" "None"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "26286e3d-5f84-409c-a5d0-29b375d010a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/XT30PW-M/AMASS/view-part/?ref=eda"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "492722f4-4af7-41f5-b2bf-455147c3e0eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "6890bb69-1a77-4c07-a2b1-ab29bdcc7c5d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" "1.2"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1cdc440e-ff6d-4774-ba7e-18afaa78fba4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/XT30PW-M/AMASS/view-part/?ref=snap"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "57abe1da-b5bd-4f95-95a1-34c6772d1d48")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" "XT30PW-M"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "80f10d92-7ffa-441b-8669-383a05f8b1df")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" "Amass"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "659d144b-ff11-4687-a0c9-db81bc45eaf0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "9daf3e57-5c17-496e-aef7-711291403671")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SNAPEDA_PN" "XT30PW-M"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "100e7a7f-18d0-442b-a4a5-aba79c31540e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1.27 1.27)
 				)
 				(justify mirror)
 			)

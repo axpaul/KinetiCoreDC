@@ -83,7 +83,7 @@
       (rectangle (start -2.2225 -2.8575) (end -0.635 -2.2225)
         (stroke (width 0.1)) (fill (type outline))
       )
-      (pin power_in line (at 5.08 0.0 180.0) (length 5.08)
+      (pin passive line (at 5.08 0.0 180.0) (length 5.08)
         (name "P"
           (effects (font (size 1.016 1.016)))
         )
@@ -91,7 +91,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 5.08 -2.54 180.0) (length 5.08)
+      (pin passive line (at 5.08 -2.54 180.0) (length 5.08)
         (name "N"
           (effects (font (size 1.016 1.016)))
         )
