@@ -1,13 +1,25 @@
-# KinetiCoreDC
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Document/Logos/KinetiCore_Logo_DC_Bold_Dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="Document/Logos/KinetiCore_Logo_DC_Bold.svg">
+    <img alt="KinetiCoreDC" src="Document/Logos/KinetiCore_Logo_DC_Bold.svg" width="440">
+  </picture>
 
-![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
-![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
-![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
-[![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)](LICENSE)
-[![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml)
-[![Manufacturing Portal & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Schematic%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC/)
+  <h1>KinetiCoreDC</h1>
 
-🌐 **Language / Langue :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
+  <p>
+    <img src="https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics" alt="MCU">
+    <img src="https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments" alt="Driver">
+    <img src="https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad" alt="EDA">
+  </p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square" alt="License"></a>
+    <a href="https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml"><img src="https://github.com/axpaul/KinetiCoreDC/actions/workflows/kibot.yml/badge.svg" alt="KiLaunch Hardware CI"></a>
+    <a href="https://axpaul.github.io/KinetiCoreDC/"><img src="https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Schematic%20%7C%20Gerbers-2f81f7?style=flat-square" alt="Manufacturing Portal & iBoM"></a>
+  </p>
+
+  <p>🌐 <strong>Language / Langue :</strong> <a href="README.md">🇫🇷 Français</a> | <a href="README.en.md">🇬🇧 English</a></p>
+</div>
 
 ---
 
@@ -113,6 +125,7 @@ KinetiCoreDC/
 ├── KinetiCoreDC.kicad_pcb       # PCB layout
 ├── KinetiCoreDC.ioc             # STM32CubeMX hardware configuration
 ├── Datasheet/                   # Key component datasheets
+├── Document/                    # Logos (Logos/), PDF schematics, and diagrams
 ├── lib/                         # Local symbols, footprints, and 3D models
 ├── README.md                    # French documentation
 ├── README.en.md                 # English documentation
